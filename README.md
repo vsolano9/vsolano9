@@ -4,7 +4,7 @@ I build small developer tools, work on systems and game engineering, and fix bug
 
 ## Tools I maintain
 
-**[limitbar](https://github.com/vsolano9/limitbar)** ([v2.4.1](https://github.com/vsolano9/limitbar/releases/tag/v2.4.1)). A Windows 11 taskbar widget that shows how much of your plan usage limits you have used. Five providers work with no setup, and you can add your own sources: a JSON HTTP endpoint mapped to bars, or a script or file that produces Limitbar's JSON format. It can also show CPU, memory, GPU, disk and network load. One 0.6 MB native Rust exe, read-only with your existing sign-ins.
+**[limitbar](https://github.com/vsolano9/limitbar)** ([v2.5.1](https://github.com/vsolano9/limitbar/releases/tag/v2.5.1)). A Windows 11 taskbar widget that shows how much of your plan usage limits you have used. Five providers work with no setup, and you can add your own sources: a JSON HTTP endpoint mapped to bars, or a script or file that produces Limitbar's JSON format. It can also show CPU, memory, GPU, disk and network load. One 0.6 MB native Rust exe, read-only with your existing sign-ins.
 
 **[heavy-gate](https://github.com/vsolano9/heavy-gate)** ([v1.0.1](https://github.com/vsolano9/heavy-gate/releases/tag/v1.0.1)). `heavy run -- cargo build` waits for a free slot and enough free RAM before it starts, so parallel sessions and scripts on one machine start their builds and renders a few at a time instead of all at once. Windows, Linux and macOS, one small Rust binary, no service, no network requests.
 
@@ -23,7 +23,7 @@ I build small developer tools, work on systems and game engineering, and fix bug
 
 ## Upstream work
 
-85 merged pull requests in 25 public repositories so far (November 2026). Mostly bug fixes and the tests that pin them. A few I like:
+98 merged pull requests in 30 public repositories so far (December 2026). Mostly bug fixes and the tests that pin them. A few I like:
 
 - [open-policy-agent/opa #8946](https://github.com/open-policy-agent/opa/pull/8946): `opa test --format json` results can be read back into structured errors.
 - [goss-org/goss #1099](https://github.com/goss-org/goss/pull/1099): fixed a nil-pointer panic in `AndMatcher` that had been open for almost two years. Four more merged there: a warning and docs for empty matcher lists ([#1097](https://github.com/goss-org/goss/pull/1097), [#1096](https://github.com/goss-org/goss/pull/1096)), a serve-test race fix ([#1098](https://github.com/goss-org/goss/pull/1098)) and SSHFP integration coverage ([#1107](https://github.com/goss-org/goss/pull/1107)).
