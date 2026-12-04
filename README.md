@@ -38,4 +38,4 @@ I build small developer tools, work on systems and game engineering, and fix bug
 - [Ishannaik/warp](https://github.com/Ishannaik/warp/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged): 9 merged, including [a signal server that refuses malformed frames instead of dropping them](https://github.com/Ishannaik/warp/pull/209).
 - [nodejs/doc-kit #933](https://github.com/nodejs/doc-kit/pull/933), [SUSE/connect-ng #429](https://github.com/SUSE/connect-ng/pull/429), [getsentry/MobileBuildMCP #456](https://github.com/getsentry/MobileBuildMCP/pull/456), and merged PRs in [sqlfmt](https://github.com/tconbeer/sqlfmt/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged) (3), [MacSai](https://github.com/iliyami/MacSai/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged) (3) and [MyIP](https://github.com/jason5ng32/MyIP/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged) (4).
 
-Site: [thechosenvictor.com](https://www.thechosenvictor.com/)
+Site: [thechosenvictor.com](https://thechosenvictor.com/)
