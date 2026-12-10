@@ -1,6 +1,6 @@
 # Victor
 
-I build small developer tools, work on systems and game engineering, and fix bugs in the open-source projects I depend on.
+I'm building [Irismere](https://thechosenvictor.com/showcase/irismere), a voxel adventure on my own Rust engine. Alongside it I make small developer tools, games and 3D kits, and fix bugs in the open-source projects I depend on.
 
 ## Tools I maintain
 
@@ -21,21 +21,28 @@ I build small developer tools, work on systems and game engineering, and fix bug
 | [localeproof](https://github.com/vsolano9/localeproof) | Locales the app ships (`*.xcstrings`, `knownRegions`, `*.lproj`) against the locales the listing promises. | npm `localeproof@0.1.0`, Action `vsolano9/localeproof@v0.1.0` |
 | [claimproof](https://github.com/vsolano9/claimproof) | What the screenshots say: Vision OCR read back and compared with String Catalogs, `.strings`, Swift literals and the price you pass in. macOS only. | Clone, build the OCR helper with `swiftc`, run with Python 3.10+ ([v0.1.1](https://github.com/vsolano9/claimproof/releases/tag/v0.1.1)) |
 
+## Games and 3D kits
+
+- **[Irismere](https://thechosenvictor.com/showcase/irismere)** (in development). Third-person voxel adventure for Windows: renderer, voxel world, simulation and tools in Rust on wgpu. No public build yet.
+- **[Shiftland](https://github.com/vsolano9/shiftland)**. Tectonic-plate puzzle for GitHub Game Off 2026, with its source. [Play it in the browser](https://thechosenvictor.itch.io/shiftland).
+- **[A Town Afloat](https://thechosenvictor.itch.io/a-town-afloat)** and **[Oathnumber](https://thechosenvictor.itch.io/oathnumber)** run in the browser; **[Break the Host](https://thechosenvictor.itch.io/break-the-host)** is a free Unreal Engine action game for Windows.
+- **[Dusk Stronghold](https://thechosenvictor.com/showcase/dusk-stronghold)** and **[Floating Village Kit](https://thechosenvictor.com/showcase/floating-village-kit)**. Modular 3D kits cut from two of those games, each with a free starter pack.
+
 ## Upstream work
 
-98 merged pull requests in 30 public repositories so far (December 2026). Mostly bug fixes and the tests that pin them. A few I like:
+[111 merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Avsolano9+-user%3Avsolano9&type=pullrequests) in 37 public repositories so far (December 2026). Mostly bug fixes and the tests that pin them. A few I like:
 
 - [open-policy-agent/opa #8946](https://github.com/open-policy-agent/opa/pull/8946): `opa test --format json` results can be read back into structured errors.
 - [goss-org/goss #1099](https://github.com/goss-org/goss/pull/1099): fixed a nil-pointer panic in `AndMatcher` that had been open for almost two years. Four more merged there: a warning and docs for empty matcher lists ([#1097](https://github.com/goss-org/goss/pull/1097), [#1096](https://github.com/goss-org/goss/pull/1096)), a serve-test race fix ([#1098](https://github.com/goss-org/goss/pull/1098)) and SSHFP integration coverage ([#1107](https://github.com/goss-org/goss/pull/1107)).
-- [carvel-dev/ytt #1000](https://github.com/carvel-dev/ytt/pull/1000): files saved with a UTF-8 BOM now parse in YAML, Starlark and text templates; [#1017](https://github.com/carvel-dev/ytt/pull/1017) allows a comment after a value, map key or annotation arguments.
+- [carvel-dev/ytt #1000](https://github.com/carvel-dev/ytt/pull/1000): files saved with a UTF-8 BOM now parse in YAML, Starlark and text templates; [#1017](https://github.com/carvel-dev/ytt/pull/1017) allows a comment after a value, map key or annotation arguments; [#1030](https://github.com/carvel-dev/ytt/pull/1030) makes `in` on an array fragment check the items, not the indexes.
 - [mariadb-operator/mariadb-operator #1963](https://github.com/mariadb-operator/mariadb-operator/pull/1963): point-in-time recovery replays binlogs with `--binary-mode`.
-- [ClickHouse/clickhouse-connect #995](https://github.com/ClickHouse/clickhouse-connect/pull/995): a failed Cython build now stops instead of silently installing the slow pure-Python fallback.
-- [streamcoreai/streamcore-server](https://github.com/streamcoreai/streamcore-server/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged): 7 merged, hardening the debug and pprof listener, from [its own mux](https://github.com/streamcoreai/streamcore-server/pull/66) to [a loopback check before it claims the port](https://github.com/streamcoreai/streamcore-server/pull/88).
+- [ClickHouse/clickhouse-connect #995](https://github.com/ClickHouse/clickhouse-connect/pull/995): a failed Cython build now stops instead of silently installing the slow pure-Python fallback; [#1255](https://github.com/ClickHouse/clickhouse-connect/pull/1255) reads the insert response before closing it in the async client.
+- [streamcoreai/streamcore-server](https://github.com/streamcoreai/streamcore-server/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged): 9 merged, mostly hardening the debug and pprof listener, from [its own mux](https://github.com/streamcoreai/streamcore-server/pull/66) to [a loopback check before it claims the port](https://github.com/streamcoreai/streamcore-server/pull/88).
 - [lacs-project/sysknife](https://github.com/lacs-project/sysknife/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged): 9 merged across setup, audit, daemon and CI checks, including [setup that refuses an install the pin file does not name](https://github.com/lacs-project/sysknife/pull/290).
 - [janosmiko/lfk #914](https://github.com/janosmiko/lfk/pull/914): every session-restored tab gets its remembered sort back.
 - [dynamodb-toolbox #1260](https://github.com/dynamodb-toolbox/dynamodb-toolbox/pull/1260): `castAs<T>()` types survive `updateLink` callbacks.
-- [jocosocial/swiftarr](https://github.com/jocosocial/swiftarr/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged): 11 merged, including [CI that now runs previously skipped tests](https://github.com/jocosocial/swiftarr/pull/568), among them database-backed auth and moderation regressions.
+- [jocosocial/swiftarr](https://github.com/jocosocial/swiftarr/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged): 14 merged, including [CI that now runs previously skipped tests](https://github.com/jocosocial/swiftarr/pull/568), among them database-backed auth and moderation regressions.
 - [Ishannaik/warp](https://github.com/Ishannaik/warp/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged): 9 merged, including [a signal server that refuses malformed frames instead of dropping them](https://github.com/Ishannaik/warp/pull/209).
 - [nodejs/doc-kit #933](https://github.com/nodejs/doc-kit/pull/933), [SUSE/connect-ng #429](https://github.com/SUSE/connect-ng/pull/429), [getsentry/MobileBuildMCP #456](https://github.com/getsentry/MobileBuildMCP/pull/456), and merged PRs in [sqlfmt](https://github.com/tconbeer/sqlfmt/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged) (3), [MacSai](https://github.com/iliyami/MacSai/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged) (3) and [MyIP](https://github.com/jason5ng32/MyIP/pulls?q=is%3Apr+author%3Avsolano9+is%3Amerged) (4).
 
-Site: [thechosenvictor.com](https://thechosenvictor.com/)
+[thechosenvictor.com](https://thechosenvictor.com/) · [itch.io](https://thechosenvictor.itch.io) · [YouTube](https://www.youtube.com/@TheChosenVictor) · [X](https://x.com/TheChosenVictor)
