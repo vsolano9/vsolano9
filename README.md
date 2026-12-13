@@ -4,6 +4,8 @@ I'm building [Irismere](https://thechosenvictor.com/showcase/irismere), a voxel 
 
 ## Tools I maintain
 
+**[vision-lens](https://github.com/vsolano9/vision-lens)** ([0.1.1 on PyPI](https://pypi.org/project/vision-lens/0.1.1/)). Exact local eyes for coding agents: an MCP server and CLI that reads screenshots, renders and video frames. One call returns the picture at native scale, every text line with its box, and measured defects (cut or colliding text, low contrast, near-miss alignment, seams, blank areas) with magnified crops, so an agent can check its own UI work instead of guessing. It also measures pixels, compares before and after, and finds every copy of an icon. `uvx vision-lens serve` on Windows, Linux and macOS; nothing leaves the machine.
+
 **[limitbar](https://github.com/vsolano9/limitbar)** ([v2.5.1](https://github.com/vsolano9/limitbar/releases/tag/v2.5.1)). A Windows 11 taskbar widget that shows how much of your plan usage limits you have used. Five providers work with no setup, and you can add your own sources: a JSON HTTP endpoint mapped to bars, or a script or file that produces Limitbar's JSON format. It can also show CPU, memory, GPU, disk and network load. One 0.6 MB native Rust exe, read-only with your existing sign-ins.
 
 **[heavy-gate](https://github.com/vsolano9/heavy-gate)** ([v1.0.1](https://github.com/vsolano9/heavy-gate/releases/tag/v1.0.1)). `heavy run -- cargo build` waits for a free slot and enough free RAM before it starts, so parallel sessions and scripts on one machine start their builds and renders a few at a time instead of all at once. Windows, Linux and macOS, one small Rust binary, no service, no network requests.
